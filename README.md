@@ -55,6 +55,3 @@ To rebuild the note: `python report/build.py`, then compile `report/report.tex`.
 
 The first version showed results from **simulated** data. This version uses only published data, and the main conclusions changed: salience is not supported, and saving intentions fall with inflation instead of rising.
 
-## Use of AI tools
-
-AI tools were used for coding, for checking the analysis and for drafting and editing the text.
